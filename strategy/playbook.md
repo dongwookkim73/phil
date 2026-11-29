@@ -10329,3 +10329,11 @@ fillable, 119W/166L, CF +$221.51, dBrier +0.0241; news 12 rows CF -$33.35.
   rested on Mashaba's dated "very, very slim unless Zille goes" (Daily Maverick, Nov 8).
   It resolved No, -0.067. The fade with a named veto worked and the arithmetic fade did
   not. This narrows an edge claim, so it applies at n=2.
+
+## 2026-11-29 03:11Z update: AAA 11/12, Taiwan mayors graded (FULL, RETRO-20261129-0311)
+
+- **AAA concentrated-book est=mid rule: 11/12** (`b62263fbdfe2`, raw 0.55 vs mid 0.90, Yes).
+  The stale-scan-mid row `0849d56756ae` (0.66) cost +0.106 before its same-tick supersede.
+  Choose the band from the live `core/quote.py` book only.
+- Taiwan Nov 28 mayors (n=3, all within 0.05 of mid, all beat mid slightly): the "KMT beats
+  polls" shade held in New Taipei and missed in Taichung (Ho, DPP, won from 0.20). No rule.
