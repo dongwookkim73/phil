@@ -10337,3 +10337,16 @@ fillable, 119W/166L, CF +$221.51, dBrier +0.0241; news 12 rows CF -$33.35.
   Choose the band from the live `core/quote.py` book only.
 - Taiwan Nov 28 mayors (n=3, all within 0.05 of mid, all beat mid slightly): the "KMT beats
   polls" shade held in New Taipei and missed in Taichung (Ho, DPP, won from 0.20). No rule.
+
+## 2026-12-01 03:10Z update: Sweden PM settled, trio joint verdict (FULL, RETRO-20261201-0310)
+
+- **Graded evidence, not a rule (n=1): PM markets price the bloc seat count, not
+  installation.** Sweden 2026: the left bloc won 176-173 and Andersson-PM traded at
+  0.865-0.905. She then lost two Riksdag votes because the flank party (V) kept its cabinet
+  demand and the swing party (C) would not back a V-dependent government. Kristersson was
+  installed on Nov 30. No @0.21 (`e746d7e1ba99`) won +$18.81, and the trio netted +$33.81 on
+  $15. Even my own 0.90 P(installed | bloc win) was too generous. A second instance would
+  justify a rule. That would be a parliamentary PM market where a flank party holds a
+  public cabinet demand that the swing party has ruled out. In that case, cap P(installed)
+  at 0.75 unless one of those two parties gives a dated climb-down. This sits next to the
+  2026-11-28 hung-council rule: kingmakers' dated statements carry the information.
