@@ -10350,3 +10350,15 @@ fillable, 119W/166L, CF +$221.51, dBrier +0.0241; news 12 rows CF -$33.35.
   public cabinet demand that the swing party has ruled out. In that case, cap P(installed)
   at 0.75 unless one of those two parties gives a dated climb-down. This sits next to the
   2026-11-28 hung-council rule: kingmakers' dated statements carry the information.
+
+## 2026-12-02 03:10Z update: Hormuz any-day pair settled (FULL, RETRO-20261202-0310)
+
+- **The 0-published-days half-gap rule (2026-10-14) covers every PortWatch leg, including
+  any-day/max-count ladders and new families.** Hormuz 5+ `f829d83ee116` recorded the raw
+  blend 0.52 against mid 0.405, with 0 in-window days published. It resolved No, +0.106. A
+  compliant 0.4625 would have scored +0.050. On every PortWatch row with fewer than 3
+  published in-window days, the note now writes `raw:<p> capped:<p>`, and est_prob is the
+  capped figure. Book-right tally on 0-day weeks: 4 of 5.
+- Graded evidence (n=1): on the Hormuz any-day week the 14d post-attack regime (~0.39/wk)
+  beat the 40d rate (~0.83/wk). The book sat near the 14d figure. Count it with the USGS
+  regime-weight pre-registration (DEEP-2026-10-07). No separate rule.
