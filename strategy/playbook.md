@@ -10362,3 +10362,18 @@ fillable, 119W/166L, CF +$221.51, dBrier +0.0241; news 12 rows CF -$33.35.
 - Graded evidence (n=1): on the Hormuz any-day week the 14d post-attack regime (~0.39/wk)
   beat the 40d rate (~0.83/wk). The book sat near the 14d figure. Count it with the USGS
   regime-weight pre-registration (DEEP-2026-10-07). No separate rule.
+
+## 2026-12-03 04:17Z update: Salesforce call rows (FULL, RETRO-20261203-0417)
+
+| Row | own/mkt | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Salesforce says "Braze" (`c06372d242db`, OVV) | 0.88/0.7475 | Yes | -0.057 (Yes @0.937) | Yes | +0.34 |
+
+OVV totals (`core/counterfactual.py ledger --skip-reason outside-view-veto`): 297 rows, 289
+fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows CF -$4.66.
+
+- **Labelling: when the spread gate fails, the skip reason is wide-spread-veto**, even if an
+  outside-view concern also applies. Braze was booked as OVV for a ">0.10 edge" measured against
+  the mid of a 0.558/0.937 book. At the ask the edge was negative, so nothing realizable was
+  declined. This changes labels only, not thresholds. It keeps the OVV slice to edges that could
+  actually have been traded.
