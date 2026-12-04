@@ -10377,3 +10377,18 @@ fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows C
   the mid of a 0.558/0.937 book. At the ask the edge was negative, so nothing realizable was
   declined. This changes labels only, not thresholds. It keeps the OVV slice to edges that could
   actually have been traded.
+
+## 2026-12-04 03:10Z update: Huang hearing words + AAA bin (FULL, RETRO-20261204-0310)
+
+- **The 2026-10-24 cap trigger has fired: above-mid word/count judgment rows go to the mid.**
+  Three above-mid rows recorded at mid + 0.05 lost in two days: Salesforce "AI" 50+
+  `1f6b1abe5a24` (+0.030), Huang "Gigawatt" `92c5b5552be2` (+0.026), Huang "Congress" 5+
+  `50214a52617c` (+0.020). None had a transcript base rate. The cap still saved 0.173 Brier
+  against the raw reads, so the direction of the rule was right and its size was not. From
+  now on, an above-mid judgment row on a say-the-word / earnings-call-mention market records
+  est = mid unless the note carries `transcript-count(k/n)` or `market-series(k/n)`. Write
+  `raw:<p> mid-held` in the note so the next deep retro can grade the raw reads. The next deep
+  retro confirms or reverses this.
+- **AAA pre-print bins with mid >= 0.80: est = mid, no shading (2026-10-25 rule, restated).**
+  Dec 3 `879302969c54` recorded 0.95 vs 0.9855 because the AAA trend alone said ~0.55; it
+  resolved Yes (+0.002). Concentrated pre-print book now right 4 of 4 events.
