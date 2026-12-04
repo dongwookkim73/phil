@@ -7990,6 +7990,20 @@ resolved No.
   bank's own last published track or a dated governor remark points away
   from the modal leg, record it at the mid even after the house calls
   have flipped.**
+  Fifth ladder, RBI Dec 4 (RETRO-20261204-1601): **+50bp to 6.00**
+  against a Reuters poll of 56/61 at +25. Both bets lost: +25 Yes
+  2cfa70bd7f83 (0.87 vs mid 0.80) and 50+ No 5cd4848be110 (0.86 vs 0.80),
+  -$10.00, dBrier about +0.10 each. Forecast rows: +0.117 / +0.116 /
+  +0.091. That passed the numeric-survey bar and still lost. The poll-based
+  modal/tail call on this bank is now 1W/1L for -$9.22 (Oct +0.78). **Amended
+  (5 ladders): when the bank moved at its previous meeting (a live hiking
+  or cutting cycle), the next meeting's size ladder is forecast-only.
+  Record the modal leg at the mid and the adjacent tail at no less than
+  its mid. No bet on either leg, whatever the poll says.** Polls lag a bank
+  that is accelerating, and the market's ~20% tail on a bigger move was
+  priced correctly here. Also: +25 Yes and 50+ No on one ladder are ONE
+  thesis (the modal lands). The $10 event cap let it go on twice, and from
+  now on that counts as one bet per ladder (`one-per-event`).
 - **USGS daily-max ladder, in-progress Poisson: first settled event
   (RETRO-20261001-2015).** Sep 30 ladder (c7cceb5a2381, 603ce1291e65,
   e879bdcdfa8c, 1150efff6222): observed max 5.6 with 3.7h left, 365d
