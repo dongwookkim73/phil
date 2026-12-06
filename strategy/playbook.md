@@ -10406,3 +10406,12 @@ fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows C
 - **AAA pre-print bins with mid >= 0.80: est = mid, no shading (2026-10-25 rule, restated).**
   Dec 3 `879302969c54` recorded 0.95 vs 0.9855 because the AAA trend alone said ~0.55; it
   resolved Yes (+0.002). Concentrated pre-print book now right 4 of 4 events.
+
+## 2026-12-06 03:15Z update: word-series counts (FULL, RETRO-20261206-0315)
+
+- **Series counts after the Dec 4-5 settlements.** Trump "Golden Dome" is 1/2 (West Point
+  2025 Yes, Reagan Forum Dec 4 No). NFL announcer "Offside(s)" is 13Y/7N (Cowboys-Packers
+  Oct 18 No, Seahawks-Broncos Yes), Laplace 14/22 = 0.64. Start the next row on either
+  series from these counts. The n=1 shrink on `15ab63fc22aa` held the row to 0.62 instead
+  of the raw 0.80 (the book reached 0.765 and also lost), so the 2026-11-02 shrink rule is
+  unchanged.
