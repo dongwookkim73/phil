@@ -10415,3 +10415,15 @@ fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows C
   series from these counts. The n=1 shrink on `15ab63fc22aa` held the row to 0.62 instead
   of the raw 0.80 (the book reached 0.765 and also lost), so the 2026-11-02 shrink rule is
   unchanged.
+
+## 2026-12-08 15:10Z update: Spanish polls overstate Vox (FULL, RETRO-20261208-1510)
+
+- **Vox seat and vote ladders: the haircut is about 3 points of vote, not 1.** For Nov 29,
+  the November polls put Vox at 63-72 seats (vote ~19%). Provisional counts give it 49-53
+  seats. That is an overstatement of ~13-18 seats, after 2023's ~1 point. `ae0e12e7844b`
+  (Vox <56) recorded 0.12 raw (0.15 shrunk) against a mid of 0.29 after a 1-point haircut, and
+  resolved Yes (dBrier +0.218). The market priced a bigger miss than I did, and it was right.
+  For the next Spanish national or regional race, shade the Vox poll average down by at
+  least 2-3 points before converting it to seats. Tag the row `unvalidated-method` until a
+  third election grades it. The haircut that hurt PP+Vox majority `a8fe51fd8175` (0.87 vs 0.89)
+  was applied to the bloc, so it does not conflict with this: PP took the Vox overstatement.
