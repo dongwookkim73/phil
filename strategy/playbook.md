@@ -10147,6 +10147,12 @@ checks the labels by hand (DEEP-2026-10-13/14 found MET prints to be labeller ar
   and TE (0.9) was wrong. Rule: estimate from the seasonal-MoM base read alone, and record the mid
   unless that read disagrees with the book by 0.10 or more. This tightens a claim of edge and
   loosens no gate.
+- **2026-12-09 tightening (RETRO-20261209-1510): no 0.10 exception for China CPI.** In Nov the
+  book won again (4 of 4 prints). My central MoM -0.2 was exact, but sd 0.3 put 0.26 on the 0.5-0.6
+  bin while the book's 0.47 was right. The 0.10 exception produced a partial shade (0.40) that
+  cost +0.084 of the +0.106 total. Rule: China NBS CPI bracket rows record the mid and log the raw
+  seasonal read in the note. Bring the exception back only after a print where the raw read beats
+  the book.
 
 ## 2026-11-11 03:10Z update: eggs Oct and Israel Oct 6 WSV rows settled (FULL, RETRO-20261111-0310)
 
