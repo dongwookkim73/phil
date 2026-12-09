@@ -10373,6 +10373,14 @@ fillable, 119W/166L, CF +$221.51, dBrier +0.0241; news 12 rows CF -$33.35.
   compliant 0.4625 would have scored +0.050. On every PortWatch row with fewer than 3
   published in-window days, the note now writes `raw:<p> capped:<p>`, and est_prob is the
   capped figure. Book-right tally on 0-day weeks: 4 of 5.
+- **2026-12-09 (RETRO-20261209-0310): the cap also binds base-rate-only rows and placeholder
+  books.** The Panama week of Nov 30 legs, 200+ `cb4615571d4b` 0.15 vs 0.305 and 195+
+  `6ddbfd8db681` 0.33 vs 0.53, were recorded without the cap, from a weekly-sum base rate
+  with 0 feed days read. The 195+ book was 0.34/0.72 with zero volume. The week landed at
+  195-199. The capped values (0.2275, 0.43) would have scored 0.095 better net. The
+  placeholder 195+ mid was on the right side anyway. Tally: book right on 5 of 7 zero-day
+  weeks. Check before every `forecast.py record` on any PortWatch leg: no `raw:`/`capped:` in
+  the note means a violation.
 - Graded evidence (n=1): on the Hormuz any-day week the 14d post-attack regime (~0.39/wk)
   beat the 40d rate (~0.83/wk). The book sat near the 14d figure. Count it with the USGS
   regime-weight pre-registration (DEEP-2026-10-07). No separate rule.
