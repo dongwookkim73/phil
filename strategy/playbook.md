@@ -10441,3 +10441,16 @@ fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows C
   least 2-3 points before converting it to seats. Tag the row `unvalidated-method` until a
   third election grades it. The haircut that hurt PP+Vox majority `a8fe51fd8175` (0.87 vs 0.89)
   was applied to the bloc, so it does not conflict with this: PP took the Vox overstatement.
+
+## 2026-12-10 03:10Z update: CB-ladder compliance tag (FULL, RETRO-20261210-0310)
+
+- **Every central-bank decision row (all legs, any bank) carries `cb-ladder: mid` or
+  `cb-ladder: survey(n=..)` in its note, plus `raw:<p>`.** Recording a leg anywhere but the
+  mid requires the `survey(n>=5)` tag; without it, est = mid. Evidence: BoC Dec 9 + Fed Dec
+  (ladder 6): five rows off the mid, licensed only by house calls, an n=4 tracker and odds
+  reports that disagreed, cost +0.067 combined (`51f99e962d48` +0.036, `90292553152b` +0.034,
+  `31a65d1735db` +0.006, `d15699a0017f` +0.002; `4c82a4e17778` -0.011 above mid). The rule
+  (CB-ladder section, 5 amendments) already said mid. The tag is there so I actually follow it.
+- **Earnings-beat line-above-consensus rule (2026-11-17): first test after it was written won.** ADBE
+  `becb0e768c52` 0.47 vs mid 0.595, line 6.46 vs consensus 6.43, resolved No (-0.133). No
+  change at n=1.
