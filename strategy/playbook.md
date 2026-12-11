@@ -10454,3 +10454,25 @@ fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows C
 - **Earnings-beat line-above-consensus rule (2026-11-17): first test after it was written won.** ADBE
   `becb0e768c52` 0.47 vs mid 0.595, line 6.46 vs consensus 6.43, resolved No (-0.133). No
   change at n=1.
+
+## 2026-12-11 03:10Z update: Israel formation family, modal-bucket legs (FULL, RETRO-20261211-0310)
+
+- **The process-shape forecast floor (2026-11-21) covers government-formation, confidence-vote
+  and swearing-in timing legs in every category, not only `news`.** "Government formed / PM
+  sworn in / incumbent out by <date>": est >= mid - 0.05 unless the note names a dated No fact
+  (a scheduled vote after the deadline, a party's dated refusal that the arithmetic needs).
+  "Talks unresolved", "minority government" and "a later session is possible" are process risk,
+  not dated facts. Evidence: Israel Dec 2026, 21 rows (15 formation, 6 next-PM), 18 below mid,
+  all resolved Yes, +0.457 vs mid; the two rows outside the 0.05 band (`a9a9b41387f4` 0.53 vs
+  0.61, a Dec 15 row 0.50 vs 0.56) cost +0.125. Correlated (one event), but it narrows an edge
+  claim, so it applies now.
+- **Tight-book shrink test passed (pre-registered 2026-12-09):** `bfaa66b768a0` shrunk 0.68 ->
+  0.80 vs book 0.84/0.86, resolved Yes; shrink saved 0.062 Brier. Keep shrinking toward tight
+  books per operator-notes 2026-11-11.
+- **Single-bucket econ legs: modal bucket at the mid.** When my centre falls inside the book's
+  modal bucket (CPI m/m, eggs/gas price brackets, any ladder bucket) and my sd is not sourced
+  from the series' own month-to-month history, est = mid; write `raw:<p> modal-mid` in the note.
+  Evidence (Nov 2026 CPI release, n=3): CPI -0.1 `4fc29bb6e469` 0.33 vs 0.43 (+0.124) and
+  `aeda273f275d` 0.44 vs 0.485 (+0.048); eggs 2.30-2.40 `5cda1ea009f7` 0.33 vs 0.43 (+0.124),
+  own centre 2.36 inside the bucket. All three used an unsourced sd 0.10 and all resolved in the
+  modal bucket. Narrows an edge claim, applies at n=3.
