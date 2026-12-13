@@ -10476,3 +10476,21 @@ fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows C
   `aeda273f275d` 0.44 vs 0.485 (+0.048); eggs 2.30-2.40 `5cda1ea009f7` 0.33 vs 0.43 (+0.124),
   own centre 2.36 inside the bucket. All three used an unsourced sd 0.10 and all resolved in the
   modal bucket. Narrows an edge claim, applies at n=3.
+
+## 2026-12-13 01:52Z update: national turnout legs at the mid (FULL, RETRO-20261213-0152)
+
+- **National-turnout legs on a liquid book (liq >= $20k, spread <= 0.03): est within mid
+  +/- 0.05.** Further only with a sourced current-cycle mobilisation figure (early/postal vote
+  counts, an official intra-day turnout print, a registration surge). Past-cycle base rates and
+  resolver-definition arguments are not enough. Note `raw:<p> turnout-mid`. Evidence (n=2, both
+  undershoots): Russia Duma Sep 2026 centre 7 points low (RETRO-20260925-1421); Spain Nov 29
+  `f2c324b3f931` 0.48 vs mid 0.58 on ">= 70%", record snap-election turnout ~78%, dB +0.094.
+  It narrows an edge claim, so it applies now.
+
+| Row | own/mkt | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Spain 2026 turnout >= 70% (`f2c324b3f931`, OVV) | 0.48/0.58 | No | +0.09 (No @0.43) | Yes | -5.00 |
+
+OVV totals (`core/counterfactual.py ledger --skip-reason outside-view-veto`): 300 rows, 292
+fillable, 123W/169L, CF +$240.69, dBrier +0.0231; side split No 92W/112L +$210.44, Yes
+31W/57L +$30.24; politics-general 44 rows CF +$54.35.
