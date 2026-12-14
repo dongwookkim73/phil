@@ -4322,3 +4322,23 @@ There are no new hourly proposals since DEEP-10-10.
 - **Ask.** Keep the `[no-ask]` slice printed, and drop those rows from the
   headline stream, per-category lines, calibration, sweeps and blend. Reading
   around it by hand works until a retro forgets.
+
+## 2026-12-14 — scan drops 630 Gamma `version: v2` markets; pool fell 504 -> 206
+
+- **Symptom.** The 2026-12-14 11:34Z scan printed `skipped 630 markets with
+  no usable token ids, by Gamma version: {'v2': 630}` and kept 206
+  candidates. The previous FULL (2026-12-13 19:54Z funnel row) kept 504.
+  `by-liquidity` alone fell from 385 to 126. `core/pmapi.token_ids()`
+  returns None for any `version` outside `SUPPORTED_VERSIONS`, so every v2
+  market is invisible to scan, forecast.py and ledger.py, whatever its ids.
+- **Why it matters.** If Polymarket is moving markets to Protocol V2, the
+  share I can see will keep shrinking, and the markets moving first look
+  like the liquid ones. That biases every category verdict toward whatever
+  is still on v1. Cycle logs cannot see it, because they only record the
+  candidates that survived.
+- **Ask.** (a) Say whether v2 markets carry usable `clobTokenIds` and a CLOB
+  book that `core/quote.py` can read. If they do, add v2 to
+  `SUPPORTED_VERSIONS` (the fill and resolution paths need the same check).
+  (b) If they don't yet, have scan.py write the v2 count into its JSON
+  header, so the funnel row records it and the trend is visible without
+  reading stderr.
