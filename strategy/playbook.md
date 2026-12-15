@@ -10494,3 +10494,16 @@ fillable, 122W/167L, CF +$247.99, dBrier +0.0232; earnings-call-mention 2 rows C
 OVV totals (`core/counterfactual.py ledger --skip-reason outside-view-veto`): 300 rows, 292
 fillable, 123W/169L, CF +$240.69, dBrier +0.0231; side split No 92W/112L +$210.44, Yes
 31W/57L +$30.24; politics-general 44 rows CF +$54.35.
+
+## 2026-12-15 15:20Z update: diplomatic-meeting-by-date at the mid (FULL, RETRO-20261215-1520)
+
+- **"Diplomatic meeting / contact by <date>" with a scheduled qualifying event in the window:
+  est >= mid** (no process-floor discount) when the rules text names the qualifying channel
+  (ombudsmen, negotiators, humanitarian contacts) and a swap, talks round or handover is
+  scheduled inside the window. Go below only on a dated slip fact (postponement announced,
+  venue cancelled), named in the note; counting-interpretation and "slips are common" are not
+  enough. Note `raw:<p> meeting-mid`. Evidence: 5/5 settled Yes against below-mid estimates
+  across 2 families: Israel x Lebanon Sep 2026 (`7d43ec49805b`, `9894fc8df165`,
+  `459635ab318c`, RETRO-20260916-0621) and RU-UA Dec 2026 (`4311efb7092d` 0.52 vs 0.57,
+  `7b47c8cd78e8` 0.86 vs 0.94; the swap began Dec 15 on schedule and the resolver counted it).
+  Narrows an edge claim, applies now.
