@@ -10270,6 +10270,11 @@ fillable, 118W/163L, CF +$233.31, dBrier +0.0232; news 11 rows CF -$28.35.
   not a dated No fact. For "finish/complete by" markets, quote the resolution rule's definition
   of finish in the note before going under mid. Evidence: Kai Cenat GTA VI `b955c3b1aa24` 0.04
   vs mid 0.0515 on the 100% pledge, resolved Yes 2.5 days after launch.
+  COUNTER-INSTANCE TALLY (RETRO-20261216-1515): rows where the floor lifted a raw read and the
+  raw side won. 1: Opus 5.6+ by Dec 15 `533192c14c3e` (raw 0.05, floored 0.10, mid 0.133,
+  spread 0.17, deadline-day read, resolved No; the floor cost 0.0075). Pre-registered: a deep
+  retro considers a deadline-day carve-out (deadline < 24h out, spread >= 0.10) only after 3
+  counter-instances with no new Yes-side loss in between.
 - **Fallback-clause reads confirmed 2/2** (CPI Oct headline 3.7 / core 2.6 resolved on the Sep
   print once BLS skipped the 12-month change). No new rule.
 
