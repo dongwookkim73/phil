@@ -10507,3 +10507,24 @@ fillable, 123W/169L, CF +$240.69, dBrier +0.0231; side split No 92W/112L +$210.4
   `459635ab318c`, RETRO-20260916-0621) and RU-UA Dec 2026 (`4311efb7092d` 0.52 vs 0.57,
   `7b47c8cd78e8` 0.86 vs 0.94; the swap began Dec 15 on schedule and the resolver counted it).
   Narrows an edge claim, applies now.
+
+## 2026-12-16 03:15Z update: scheduled exchange/handover legs (FULL, RETRO-20261216-0315)
+
+- **The meeting-mid rule now also covers "exchange / handover / release by <date>" legs** that
+  have an officially announced date inside the window. Set est >= the last mid from before any
+  slide. Neither an unexplained book slide nor generic "these slip" risk moves est below that mid.
+  Only a dated slip fact does (postponement announced, venue or list dispute confirmed by either
+  side), and the note must name it. Note `raw:<p> meeting-mid`. Evidence: RU-UA major exchange by
+  Dec 15. The mid slid 0.545 -> 0.44 -> 0.34 with no slip fact, and I followed it part of the way
+  (`9493adddc02b` 0.47, `12d43529fb3e` 0.38). The swap ran Dec 15 on schedule, so the rule would
+  have held both rows at 0.545. The RU-UA family is now 8/8 Yes across meeting and exchange legs.
+  Narrows an edge claim, applies now.
+
+| Row | own/mkt | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| US x Iran ceasefire by Nov 30 (`63fdecc8df13`, OVV) | 0.40/0.555 | No | ~+0.15 (No @0.45) | Yes | -5.00 |
+| Korea SA UR unchanged Oct->Nov (`33372eb3e036`, OVV) | 0.33/0.59 | No | +0.00 (No @0.67) | No | +2.46 |
+
+OVV totals (`core/counterfactual.py ledger --skip-reason outside-view-veto`): 302 rows, 294
+fillable, 124W/170L, CF +$238.15, dBrier +0.0226; side split No 93W/113L +$207.91, Yes
+31W/57L +$30.24.
