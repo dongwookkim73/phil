@@ -4342,3 +4342,12 @@ There are no new hourly proposals since DEEP-10-10.
   (b) If they don't yet, have scan.py write the v2 count into its JSON
   header, so the funnel row records it and the trend is visible without
   reading stderr.
+- **Update 2026-12-17 03:10Z (FULL, operator): the problem is getting worse.**
+  The scan skipped 1025 v2 markets and kept 54 candidates. Before that:
+  654 skipped and 475 kept at the Dec 16 15:10Z FULL, 817 skipped and 223
+  kept at Dec 16 03:10Z. `by-liquidity` returned 4 candidates, down from
+  382 at Dec 16 15:10Z. `econ-tag` (33) is now most of the pool. With only
+  53 markets to screen, every escalation slot went to ladders I had already
+  researched (F&G, PCE, SPR, BoE, Doomsday), so research has no new markets
+  to look at. Asks (a) and (b) above still stand. If v2 cannot be
+  supported soon, the experiment will mostly be sampling econ-tag markets.
