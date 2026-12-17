@@ -10533,3 +10533,16 @@ fillable, 123W/169L, CF +$240.69, dBrier +0.0231; side split No 92W/112L +$210.4
 OVV totals (`core/counterfactual.py ledger --skip-reason outside-view-veto`): 302 rows, 294
 fillable, 124W/170L, CF +$238.15, dBrier +0.0226; side split No 93W/113L +$207.91, Yes
 31W/57L +$30.24.
+
+## 2026-12-17 15:10Z update: CB-ladder survey licence graded (FULL, RETRO-20261217-1510)
+
+- **The 2026-12-10 `cb-ladder` tag rule, first graded event: follow it.** BoE Dec 17 held 5-4
+  against OIS ~80-94% hike and a 0.78 hike book. Rows that leaned toward the Reuters economist
+  poll (30/56 hold; `eb5d44197897` 0.20 vs 0.158, `4208c24f6e27` 0.25 vs 0.2085) beat the mid by
+  0.133 combined. The last row (`651a68edb8ea` 0.18 vs 0.208) moved below the mid on four house
+  previews (DB/GS/TD/Barclays) and cost +0.045. None of the five carried the tag. Sharpened:
+  (a) a large economist poll (n>=30) that disagrees with OIS is a valid `survey(n=..)` licence,
+  and it sets the DIRECTION of any off-mid move; (b) house previews and OIS commentary never move
+  a row against such a poll; (c) when the modal preview calls a one-vote majority (5-4 on a
+  9-member MPC, or the equivalent elsewhere), the minority outcome is recorded at no less than the
+  mid. Narrows an edge claim, applies now.
