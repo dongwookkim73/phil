@@ -10546,3 +10546,15 @@ fillable, 124W/170L, CF +$238.15, dBrier +0.0226; side split No 93W/113L +$207.9
   a row against such a poll; (c) when the modal preview calls a one-vote majority (5-4 on a
   9-member MPC, or the equivalent elsewhere), the minority outcome is recorded at no less than the
   mid. Narrows an edge claim, applies now.
+
+## 2026-12-21 21:30Z update: F&G bracket sd floor (FULL, RETRO-20261221-2130)
+
+- **CNN Fear & Greed bracket rows: per-close sd floor 6 points (h closes → sd >= 6*sqrt(h)),
+  and any single 10-wide bucket is capped at 0.55 when >= 1 close remains.** These hold until a
+  validated sd (from a real daily series) replaces them. Evidence: Dec 18 ladder, first contact.
+  Realised moves were 23 -> 32 -> ~40 (+9, +8; the +8 came on a flat S&P day, because momentum and
+  breadth components lag). The rows with sd 3.5-5 (`5cb60825aee9` <=24 0.63, `976db6313280` 25-34
+  0.71) cost +0.45 vs mid. The near buckets came to +0.195 net, after excluding two tail rows
+  scored against placeholder mids. Family n=10 on one path, so this is a variance input, not a
+  category verdict. F&G stays forecast-only (first-contact, unvalidated-method) and no bet is
+  placed. Narrows an estimate, applies now.
