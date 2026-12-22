@@ -10106,6 +10106,14 @@ WSV tool totals (`core/counterfactual.py ledger --skip-reason wide-spread-veto`)
   comp. Floor did not trigger (no bracket mid >= 0.55). Floor tally: event 2 of 8 post-rule,
   Friday-actuals rows net +0.303 vs mids.
 
+- **Graded 2026-12-22 (RETRO-20261222-0315): Doomsday and Dune, events 3-4 of 8 post-rule.**
+  Their Friday-actuals rows net -0.041 vs mids (Doomsday 360-400M modal at 0.75 vs 0.71, Dune 70-90M
+  at 0.94 vs 0.905). The long-range Doomsday >=400M reads (Dec 6 0.62 vs 0.845, Dec 12 0.78 vs 0.93)
+  netted -0.587 against the book. The threshold sat 11% above the all-time OW record (BND 360.1M)
+  while a PLF competitor held IMAX. HYPOTHESIS ONLY, to test at the next tentpole: when a
+  long-range bracket threshold sits above the all-time record, the book overprices the "record +
+  more" leg. n=1 event. Category stays no-bet; no floor or sd tuning.
+
 ## 2026-11-08 00:25Z update: Bab el-Mandeb Oct 31 MA ladder (FULL, RETRO-20261108-0025)
 
 | Row | own/mkt | Side | Edge | Result | CF pnl |
