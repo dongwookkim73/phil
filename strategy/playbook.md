@@ -7429,6 +7429,14 @@ statement vs printed value, 2024 on) so the carve-out can be tested on
 it; if wrong, record that "running at about" is looser than the
 Powell-era formula and stop treating it as a staff point estimate.
 
+**2026-12-24 note (RETRO-20261224-0315, Nov PCE):** the hand CPI->PCE
+headline-MoM mapping (rescale CPI energy drag to PCE weights) gave ~0.05
+and printed 0.1; I had moved the MoM <=0.0 row from 0.42 to 0.50 toward
+one outlier preview (WF +0.04) against a 0.1 consensus, and skewed the
+YoY ladder low (3.8 at 0.11; printed 3.8). Until the mapping has >= 3
+graded releases, headline-PCE legs anchor on the published consensus; the
+mapping may widen the distribution around it but not shift its centre.
+
 **Mech, same cycle (3 market-aware + 1 paired v4, all off-chain first
 try, context delivered: `market_prob_seen` equalled the sent price on all
 three).** The tool's retrieval missed the decisive current fact on every
