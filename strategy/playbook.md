@@ -10574,3 +10574,20 @@ fillable, 124W/170L, CF +$238.15, dBrier +0.0226; side split No 93W/113L +$207.9
   scored against placeholder mids. Family n=10 on one path, so this is a variance input, not a
   category verdict. F&G stays forecast-only (first-contact, unvalidated-method) and no bet is
   placed. Narrows an estimate, applies now.
+
+## 2026-12-27 15:10Z update: Christmas snow WSV rows settled (FULL, RETRO-20261227-1510)
+
+| Row | own/mkt | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Cleveland Xmas snow (`b5a52c5b0cca`, WSV) | 0.20/0.555 | No | +0.21 (No @0.59, spread 0.29) | No | +3.47 |
+| Philly Xmas snow (`2535a05218b7`, WSV) | 0.22/0.44 | No | +0.11 (No @0.67, spread 0.22) | No | +2.46 |
+
+WSV totals (`core/counterfactual.py ledger --skip-reason wide-spread-veto`): 115 rows, 101
+trd, 53W/48L, CF -$62.56, dBrier -0.0136; side split No 29W/33L -$92.33, Yes 24W/15L
++$29.78; weather 4 trd 4W +$10.03. Both edges are under min_edge_wide_book, so the gate
+applied as written.
+
+- **Holiday-snow ladders on thin books (tally, no rule):** NWS AFD/point-forecast reads beat
+  the mid 4/4 rows (live net -0.413), and the books priced the narrative at 0.44-0.56 on
+  0.1in thresholds at PHL/CLE. Two cities, one storm, n=2 events: grade the next holiday
+  weather ladder the same way before any carve-out.
