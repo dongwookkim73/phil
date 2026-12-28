@@ -10591,3 +10591,14 @@ applied as written.
   the mid 4/4 rows (live net -0.413), and the books priced the narrative at 0.44-0.56 on
   0.1in thresholds at PHL/CLE. Two cities, one storm, n=2 events: grade the next holiday
   weather ladder the same way before any carve-out.
+
+## 2026-12-28 03:10Z update: AAA $3.35 Low WSV row settled (FULL, RETRO-20261228-0310)
+
+| Row | own/mkt | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| AAA gas $3.35 Low, Dec26 series (`79bda145ddb7`, WSV) | 0.72/0.525 | Yes | -0.26 (Yes @0.98, refused) | Yes | 0.00 (refused) |
+
+WSV totals: 116 rows, 101 trd, 53W/48L, CF -$62.56, dBrier -0.0148; side split No 29W/33L
+-$92.33, Yes 24W/15L +$29.78; commodities 3 trd +$5.71. A placeholder book (0.07/0.98,
+$10 liq) offered no fill on either side. The forecast beat the mid by -0.147, but that
+mid carried no information. Tally only, no rule change.
