@@ -10602,3 +10602,14 @@ WSV totals: 116 rows, 101 trd, 53W/48L, CF -$62.56, dBrier -0.0148; side split N
 -$92.33, Yes 24W/15L +$29.78; commodities 3 trd +$5.71. A placeholder book (0.07/0.98,
 $10 liq) offered no fill on either side. The forecast beat the mid by -0.147, but that
 mid carried no information. Tally only, no rule change.
+
+## 2026-12-29 03:10Z update: F&G Dec 24 ladder settled (FULL, RETRO-20261229-0310)
+
+- **F&G sd floor: pre-registered raise trigger.** The Dec 24 ladder resolved 45-55. The
+  index ran from ~24 on Dec 16 to ~49 on Dec 23, about 10 per close. The pre-floor Dec 16
+  set (sd ~3.7 per close) cost +0.165 vs mid: `3ec2104e0609` called 45-55 at 0.03 and it
+  hit (+0.260). Live rows netted +0.002. Together with the Dec 18 ladder (~12 per close),
+  both ladders sit on ONE rally path, so the floor stays at 6 for now. Trigger: if the
+  next F&G ladder on a different path also realises more than 6 per close over its
+  window, raise the floor to 8 in that retro. Adds a grading rule; no estimate changes
+  now.
