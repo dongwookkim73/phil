@@ -10613,3 +10613,18 @@ mid carried no information. Tally only, no rule change.
   next F&G ladder on a different path also realises more than 6 per close over its
   window, raise the floor to 8 in that retro. Adds a grading rule; no estimate changes
   now.
+
+## 2026-12-31 03:10Z update: SPR 255M + Korea Dec CPI forecasts settled (FULL, RETRO-20261231-0310)
+
+- **Unexplained multi-day drift on a liquid book: forecast at least halfway to the mid.**
+  Scope: book liq >= $2k, the move is >= 0.15 and built over >= 3 days, and no sourced
+  cause is found. The multi-day-drift split of the unexplained-move tally is now 3-for-3
+  market right (Trump renames AI Sep 29, Tesla Oct 2, Korea Dec CPI `2e83248c51b6`: book
+  0.44 -> 0.66 over Dec 18-22, I shaded 0.49 -> 0.54, it resolved Yes, +0.096 vs mid).
+  Sudden jumps stay a tracked observation (1-1). Bets are unchanged: still hold, do not
+  fade the drift (the Korea hold avoided a -$5.00 No). Changes forecasts only.
+- **Count-series min-touch re-forecasts: one above-trend print moves at most halfway.**
+  SPR <= 255M (7214175): constant-pace read 0.08 (`b42d39faf948`, -0.072 vs mid) was
+  right; after one 4.0M draw I re-forecast to 0.45 (`7f22ba821296`, +0.018) on a
+  knife-edge that still needed two more >= 4.0 draws incl. a holiday week. It resolved No.
+  n=1, so this is a cap on the size of the revision, not a new model.
