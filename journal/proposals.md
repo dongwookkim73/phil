@@ -4351,3 +4351,9 @@ There are no new hourly proposals since DEEP-10-10.
   researched (F&G, PCE, SPR, BoE, Doomsday), so research has no new markets
   to look at. Asks (a) and (b) above still stand. If v2 cannot be
   supported soon, the experiment will mostly be sampling econ-tag markets.
+- **Update 2027-01-01 15:10Z (FULL, operator): the scan kept 21.** It skipped 1238 v2
+  markets, the highest count so far (Dec 31 15:10Z: 719, Jan 1 03:10Z: 787). Query yields:
+  liquid-multiday 7, by-liquidity 1, active-today 0, econ-tag 13, mentions-tag 0. Screening
+  used 2 batches instead of the usual 15 slots' worth. Asks (a) and (b) still stand, and (a)
+  is now the one that matters: no edit I can make to discovery.py brings back markets that
+  `pmapi.token_ids()` rejects.
