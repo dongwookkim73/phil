@@ -10664,3 +10664,26 @@ trd, 57W/62L, CF -$121.04, dBrier +0.0204. OVV totals: 307 rows, 299 trd, 126W/1
 +$226.42, dBrier +0.0245; side split No 95W/114L +$206.18, Yes 31W/59L +$20.24. On the
 Parcl family the gates saved about $67 (WSV $58.9, OVV $8.1 on the three rows above). The
 only leg that got past them lost.
+
+## 2027-01-01 15:10Z update: year-end singles settled (FULL, RETRO-20270101-1510)
+
+- **"Become law by <date>": intent to sign is outcome evidence, not date evidence.** On
+  S.6088 (markets 1426259/1426260) I priced the Dec 31 signature below the book from
+  presentment timing, the holiday and sine die adjournment, and every such row beat the mid
+  (-0.023 to -0.101). The one row I shaded UP on Trump's "I'm going to sign it" quote
+  (`a2e5ace75c67`) lost 0.015 to the mid. He then let it become law unsigned around Jan 1. For
+  signature-deadline markets, price the date from presentment plus the 10-day clock (Sundays
+  excluded), pocket-veto and unsigned-law mechanics after adjournment, and the pattern of
+  end-of-Congress signings. A stated intent moves the date estimate only if it names a day.
+- **Unexplained-move tally, sudden-jump split now 1-2 (market wrong twice).** S.6088 chip
+  security: the book jumped 0.645 -> 0.755 in one day with no sourced cause. Raw 0.57 was
+  shrunk to 0.72 under the operator 2026-11-11 tight-book rule (`549ada5b4826`). It resolved
+  No, and the shrink cost 0.19 Brier. The multi-day-drift split is unchanged at 3-for-3 market
+  right. This is an observation only: the shrink rule is operator guidance, and the
+  counter-example is noted in the retro for the operator.
+- **Truncated rules on a count-by-date threshold: est <= mid until the clause is read.**
+  Measles >= 10,000 (`64ff72eaa125`, 0.80 vs mid 0.78, resolved No, +0.032). The note itself
+  said the resolution-timing clause was unread, and the count needed +790 through a holiday
+  reporting lag. Before forecasting such a market, fetch the full gamma `description`. If the
+  clause still can't be read, the estimate may not exceed the mid on the side that needs
+  late reports.
