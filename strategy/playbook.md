@@ -8475,6 +8475,10 @@ read. The 90-day legs stay forecast-only (`unvalidated-method`).
   the family forecast-only. Other validated feeds (USGS, PortWatch) do
   NOT inherit this exemption. Each needs its own resolver-matched
   zero-crossing record first.
+  **REVOKED 2027-01-01 (RETRO-20270101-0310): the kill switch fired.**
+  3989eabf623a lost -$5.00 because NYC settled at $445-458K (-33% in Q4).
+  Parcl is forecast-only, with no exemption and no bets. See the
+  2027-01-01 update (seeded-ladder placement rule).
 - **Parcl Dec31 pre-registration (b), freshly-seeded-ladder carve-out to
   max_spread: REJECTED.** Three reasons. The one leg that met the
   zero-crossing standard (NYC) already traded on a <= 0.06 book, so the
@@ -10628,3 +10632,35 @@ mid carried no information. Tally only, no rule change.
   right; after one 4.0M draw I re-forecast to 0.45 (`7f22ba821296`, +0.018) on a
   knife-edge that still needed two more >= 4.0 draws incl. a holiday week. It resolved No.
   n=1, so this is a cap on the size of the revision, not a new model.
+
+## 2027-01-01 03:10Z update: Parcl Dec31 family settled, seeded-ladder rule (FULL, RETRO-20270101-0310)
+
+- **Seeded-ladder placement is information.** Sometimes a new bracket ladder on a validated
+  feed (Parcl, PortWatch, USGS, AAA, any index ladder) is centred away from the live reading of
+  its resolution series. The spot value then sits outside the ladder or in a tail bracket.
+  Never treat that ladder as "mis-seeded". Any row on the spot side of the ladder centre gets
+  est <= 0.50, unless the note names a dated fact the seeder could not have had (a print
+  released after the ladder's creation). Every such row's note carries
+  `ladder-centre:<v> spot:<v>`. Evidence: in the Parcl Dec31 family, all 9 settled ladders
+  resolved at or near their bottom bracket, on the ladder-centre side of spot. NYC went from
+  ~671K to 445-458K, and Chicago, DC, Denver, SF, LA, Austin and US all fell too. The family
+  was 96 forecast rows; housing-index forecasts run brier_delta +0.038 over n=81. The one
+  exempted bet, 3989eabf623a, lost $5. I could not determine whether the cause was a Parcl
+  methodology change or a deep Q4 seasonal low (the resolution pages can't be fetched). The
+  rule holds either way, because the seeder knew something my 2020-26 history did not. It
+  narrows an edge claim, so it applies now at n=1 event.
+- **Parcl: forecast-only (kill switch).** The DEEP-2026-10-03 zero-crossing exemption is
+  revoked. The validated-feed sweep keeps Parcl for forecasts only.
+
+| Row | own/mkt | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Parcl Dec31 WSV family, 18 rows (Oct 2 set + SF f9d58ef036d0) | 0.15-0.99 / 0.14-0.27 | mostly Yes | +0.15..+0.70 | 14 lost, 4 won | -58.89 |
+| Chicago >=327K (`95486f90c0da`, OVV) | 0.87/0.215 | Yes | +0.65 | No | -5.00 |
+| DC >=521K (`965e05069071`, OVV) | 0.27/0.12 | Yes | +0.13 | No | -5.00 |
+| DC bracket (`84dc384953b2`, OVV) | - | No | +0.23 | No | +1.94 |
+
+WSV totals (`core/counterfactual.py ledger --skip-reason wide-spread-veto`): 135 rows, 119
+trd, 57W/62L, CF -$121.04, dBrier +0.0204. OVV totals: 307 rows, 299 trd, 126W/173L, CF
++$226.42, dBrier +0.0245; side split No 95W/114L +$206.18, Yes 31W/59L +$20.24. On the
+Parcl family the gates saved about $67 (WSV $58.9, OVV $8.1 on the three rows above). The
+only leg that got past them lost.
