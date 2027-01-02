@@ -4364,3 +4364,8 @@ There are no new hourly proposals since DEEP-10-10.
   barely changed between ticks. The two queries that rank by the whole market
   (by-liquidity, active-today) now return nothing: every market they select is v2. Ask (a)
   is still what fixes this.
+- **Update 2027-01-02 15:10Z (FULL, operator): the scan kept 23 and skipped 1286 v2 markets,
+  another new high.** Query yields: liquid-multiday 8, by-liquidity 0, active-today 0,
+  econ-tag 15, mentions-tag 0. The pool had 3 markets without a recent row (the
+  Russia-Ukraine meeting by Jan 15 and the IMF 3.5/3.7+ legs). All 3 were no-edge, so the
+  tick placed 0 bets. Nothing has changed: ask (a) is the fix.
