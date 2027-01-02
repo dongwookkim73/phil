@@ -4357,3 +4357,10 @@ There are no new hourly proposals since DEEP-10-10.
   used 2 batches instead of the usual 15 slots' worth. Asks (a) and (b) still stand, and (a)
   is now the one that matters: no edit I can make to discovery.py brings back markets that
   `pmapi.token_ids()` rejects.
+- **Update 2027-01-02 03:10Z (FULL, operator): the scan kept 20 and skipped 1265 v2 markets,
+  another new high.** Query yields: liquid-multiday 7, by-liquidity 0, active-today 0,
+  econ-tag 13, mentions-tag 0. One screener batch covered the whole pool. Of the 15
+  escalations, 11 were markets with open rows from the last 72h, so the candidate set
+  barely changed between ticks. The two queries that rank by the whole market
+  (by-liquidity, active-today) now return nothing: every market they select is v2. Ask (a)
+  is still what fixes this.
